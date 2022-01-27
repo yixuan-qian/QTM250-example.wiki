@@ -1,2 +1,2 @@
 Welcome to the QTM250-example wiki!
-![terminal](https://www.dailypaws.com/dogs-puppies/dog-names/golden-retriever-names)
+![terminal](https://www.countryliving.com/uk/wildlife/pets/advice/a2899/buying-puppy-tips/)
